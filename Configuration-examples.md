@@ -9,16 +9,16 @@ Example configuration:
 
 ```yaml
 alacritty:
-enabled: true
-files:
-  default:
-  path: ~/.config/alacritty/alacritty.yml
-  mode: replace
-  start_marker: "# <<<<<<<<<<"
-  end_marker: "# >>>>>>>>>>"
+  enabled: true
+  files:
+    default:
+      path: ~/.config/alacritty/alacritty.yml
+      mode: replace
+      start_marker: "# <<<<<<<<<<"
+      end_marker: "# >>>>>>>>>>"
 ```
 
-Replace the theme defition in the Alacritty onfig file by:
+Replace the theme definition in the Alacritty config file by:
 
 ```
 # <<<<<<<<<<
@@ -224,14 +224,20 @@ Example configuration:
 
 ```
 #### konsole
-- Repo: TODO
+- Repo: https://github.com/cskeeters/base16-konsole
 
 Example configuration:
+```yaml
+konsole:
+  enabled: true
+  files:
+    default:
+      path: ~/.local/share/konsole/base16.colorscheme
+      mode: rewrite
 ```
 
-//TODO
+Then select the theme under appearance in profile settings.
 
-```
 #### mintty
 - Repo: TODO
 
@@ -559,11 +565,25 @@ Example configuration:
 
 ```
 #### zathura
-- Repo: TODO
+- Repo: https://github.com/HaoZeke/base16-zathura
 
 Example configuration:
+```yaml
+zathura:
+  enabled: true
+  files:
+    default:
+      path: ~/.config/zathura/zathurarc
+      mode: replace
+      start_marker: "# <<<<<<<<<<"
+      end_marker: "# >>>>>>>>>>"
 ```
 
-//TODO
+Add these lines to your zathurarc file:
 
 ```
+# <<<<<<<<<<
+# >>>>>>>>>>
+```
+
+If you want to use the recolor options then you have to add them after the lines above.
