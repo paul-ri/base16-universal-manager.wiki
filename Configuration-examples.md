@@ -1,6 +1,3 @@
-
-
-
 #### alacritty
 - Repo: https://github.com/aaron-williamson/base16-alacritty
 
@@ -26,7 +23,7 @@ Replace the theme definition in the Alacritty config file by:
 ```
 
 #### binary-ninja
-- Repo: https://github.com/evanrichter/base16-binary-ninja
+- Repo: TODO
 
 Example configuration:
 ```
@@ -35,7 +32,7 @@ Example configuration:
 
 ```
 #### blink
-- Repo: https://github.com/niklaas/base16-blink.git
+- Repo: TODO
 
 Example configuration:
 ```
@@ -44,7 +41,7 @@ Example configuration:
 
 ```
 #### c_header
-- Repo: https://github.com/m1sports20/base16-c_header
+- Repo: TODO
 
 Example configuration:
 ```
@@ -53,7 +50,7 @@ Example configuration:
 
 ```
 #### concfg
-- Repo: https://github.com/h404bi/base16-concfg
+- Repo: TODO
 
 Example configuration:
 ```
@@ -62,7 +59,7 @@ Example configuration:
 
 ```
 #### conemu
-- Repo: https://github.com/martinlindhe/base16-conemu
+- Repo: TODO
 
 Example configuration:
 ```
@@ -107,14 +104,19 @@ Example configuration:
 
 ```
 #### fzf
-- Repo: TODO
+- Repo: https://github.com/fnune/base16-fzf
 
 Example configuration:
+```yaml
+fzf:
+  enabled: true
+  files:
+    default:
+      path: ~/.fzf-base16.sh
+      mode: rewrite
 ```
+Then add the line `source $HOME/.fzf-base16.sh` to your bash, zsh, etc.
 
-//TODO
-
-```
 #### gnome-terminal
 - Repo: TODO
 
@@ -215,14 +217,26 @@ Example configuration:
 
 ```
 #### kitty
-- Repo: TODO
+- Repo: https://github.com/kdrag0n/base16-kitty
 
 Example configuration:
+```yaml
+kitty:
+  enabled: true
+  files:
+    default:
+      path: ~/.config/kitty/kitty.conf
+      mode: replace
+      start_marker: "# <<<<<<<<<<"
+      end_marker: "# >>>>>>>>>>"
 ```
 
-//TODO
-
+Replace the theme defition in the Kitty config file with:
 ```
+# <<<<<<<<<<
+# >>>>>>>>>>
+```
+
 #### konsole
 - Repo: https://github.com/cskeeters/base16-konsole
 
@@ -586,4 +600,5 @@ Add these lines to your zathurarc file:
 # >>>>>>>>>>
 ```
 
-If you want to use the recolor options then you have to add them after the lines above.
+If you want to use the recolor options then you will have to replace `default`
+with `recolor` in the config.
