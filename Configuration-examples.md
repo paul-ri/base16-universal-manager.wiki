@@ -507,14 +507,20 @@ Example configuration:
 
 ```
 #### vim
-- Repo: TODO
+- Repo: https://github.com/chriskempson/base16-vim
 
 Example configuration:
 ```
-
-//TODO
-
+vim:
+  enabled: true
+  files:
+    default:
+      path: ~/.vim/colors/base16.vim
+      mode: rewrite
 ```
+
+Then add `colorscheme base16` to your vim config
+
 #### vis
 - Repo: TODO
 
