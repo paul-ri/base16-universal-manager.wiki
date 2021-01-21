@@ -12,7 +12,8 @@ vim:
 neovim:
   enabled: true
   template: vim
-  default:
-    path: ~/.config/nvim/colors/base16.vim
-    mode: rewrite
+  files:
+    default:
+      path: ~/.config/nvim/colors/base16.vim
+      mode: rewrite
 ```
