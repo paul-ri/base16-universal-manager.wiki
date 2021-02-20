@@ -381,13 +381,22 @@ Example configuration:
 
 ```
 #### rofi
-- Repo: TODO
+- Repo: https://gitlab.com/0xdec/base16-rofi
 
 Example configuration:
 ```yaml
-
-//TODO
-
+rofi:
+  enabled: true
+  files:
+    default:
+      path: ~/.config/rofi/base16-theme.rasi
+      mode: rewrite
+```
+In the `~/.config/rofi/config.rasi` file, add:
+```
+configuration {
+  theme: "~/.config/rofi/base16-theme.rasi";
+}
 ```
 #### shell
 - Repo: TODO
