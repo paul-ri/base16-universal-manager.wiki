@@ -264,6 +264,21 @@ konsole:
 
 Then select the theme under appearance in profile settings.
 
+#### mako
+- Repo: https://github.com/Eluminae/base16-mako
+
+Example configuration:
+```yaml
+mako:
+  enabled: true
+  hook: makoctl reload
+  files:
+    default:
+      path: ~/.config/mako/config
+      mode: replace
+      start_marker: "# <<<<<<<<<<"
+      end_marker: "# >>>>>>>>>>"
+```
 #### mintty
 - Repo: TODO
 
