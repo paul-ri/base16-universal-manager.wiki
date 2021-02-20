@@ -399,13 +399,26 @@ configuration {
 }
 ```
 #### shell
-- Repo: TODO
+- Repo: https://github.com/chriskempson/base16-shell
 
 Example configuration:
 ```yaml
-
-//TODO
-
+shell:
+  enabled: true
+  files:
+    default:
+      path: ~/.base16_theme
+      mode: rewrite
+```
+For bash: in `~/.bashrc`, add:
+```bash
+[ -f ~/.base16_theme ] && . ~/.base16_theme
+```
+If you use the fish shell: in `~/.config/fish/config.fish`, add:
+```fish
+if status --is-interactive; and status --is-login
+    [ -f ~/.base16_theme ] && eval sh '"'(realpath ~/.base16_theme)'"'
+end
 ```
 #### scide
 - Repo: TODO
