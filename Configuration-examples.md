@@ -585,10 +585,14 @@ vim:
   files:
     default:
       path: ~/.vim/colors/base16.vim
-      mode: rewrite
+      mode: replace
+        start_marker: '" <<<<<<<<<<'
+        end_marker: '" >>>>>>>>>>'
 ```
 
-Then add `colorscheme base16` to your vim config
+Then:
+* Add `colorscheme base16` to your vim config. Also add `let base16colorspace=256` before calling the colorscheme command if [you have a 256 colorspace](https://github.com/chriskempson/base16-vim#256-colorspace).
+* Create a `~/.vim/colors/base16.vim` file with the base16-universal-manager markers and the following command at the end of the file: `let g:colors_name="base16"`.
 
 #### vis
 - Repo: TODO
