@@ -511,13 +511,19 @@ Example configuration:
 
 ```
 #### termite
-- Repo: TODO
+- Repo: https://github.com/khamer/base16-termite
 
 Example configuration:
 ```yaml
-
-//TODO
-
+termite:
+  enabled: true
+  hook: killall -USR1 termite
+  files:
+    default:
+      path: ~/.config/termite/config
+      mode: replace
+      start_marker: "# <<<<<<<<<<"
+      end_marker: "# >>>>>>>>>>"
 ```
 #### termux
 - Repo: TODO
