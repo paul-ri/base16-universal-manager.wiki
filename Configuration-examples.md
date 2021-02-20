@@ -86,13 +86,18 @@ Example configuration:
 
 ```
 #### dunst
-- Repo: TODO
+- Repo: https://github.com/khamer/base16-dunst
 
 Example configuration:
-```
-
-//TODO
-
+```yaml
+dunst:
+  enabled: true
+  files:
+    default:
+      path: ~/.config/dunst/dunstrc
+      mode: replace
+      start_marker: "# <<<<<<<<<<"
+      end_marker: "# >>>>>>>>>>"
 ```
 #### emacs
 - Repo: TODO
