@@ -26,7 +26,7 @@ Replace the theme definition in the Alacritty config file by:
 - Repo: TODO
 
 Example configuration:
-```
+```yaml
 
 //TODO
 
@@ -35,7 +35,7 @@ Example configuration:
 - Repo: TODO
 
 Example configuration:
-```
+```yaml
 
 //TODO
 
@@ -44,7 +44,7 @@ Example configuration:
 - Repo: TODO
 
 Example configuration:
-```
+```yaml
 
 //TODO
 
@@ -53,7 +53,7 @@ Example configuration:
 - Repo: TODO
 
 Example configuration:
-```
+```yaml
 
 //TODO
 
@@ -62,7 +62,7 @@ Example configuration:
 - Repo: TODO
 
 Example configuration:
-```
+```yaml
 
 //TODO
 
@@ -71,7 +71,7 @@ Example configuration:
 - Repo: TODO
 
 Example configuration:
-```
+```yaml
 
 //TODO
 
@@ -80,7 +80,7 @@ Example configuration:
 - Repo: TODO
 
 Example configuration:
-```
+```yaml
 
 //TODO
 
@@ -98,7 +98,7 @@ Example configuration:
 - Repo: TODO
 
 Example configuration:
-```
+```yaml
 
 //TODO
 
@@ -121,7 +121,7 @@ Then add the line `source $HOME/.fzf-base16.sh` to your bash, zsh, etc.
 - Repo: TODO
 
 Example configuration:
-```
+```yaml
 
 //TODO
 
@@ -130,7 +130,7 @@ Example configuration:
 - Repo: TODO
 
 Example configuration:
-```
+```yaml
 
 //TODO
 
@@ -139,7 +139,7 @@ Example configuration:
 - Repo: TODO
 
 Example configuration:
-```
+```yaml
 
 //TODO
 
@@ -148,7 +148,7 @@ Example configuration:
 - Repo: TODO
 
 Example configuration:
-```
+```yaml
 
 //TODO
 
@@ -157,7 +157,7 @@ Example configuration:
 - Repo: TODO
 
 Example configuration:
-```
+```yaml
 
 //TODO
 
@@ -166,7 +166,7 @@ Example configuration:
 - Repo: TODO
 
 Example configuration:
-```
+```yaml
 
 //TODO
 
@@ -175,7 +175,7 @@ Example configuration:
 - Repo: TODO
 
 Example configuration:
-```
+```yaml
 
 //TODO
 
@@ -184,7 +184,7 @@ Example configuration:
 - Repo: TODO
 
 Example configuration:
-```
+```yaml
 
 //TODO
 
@@ -193,7 +193,7 @@ Example configuration:
 - Repo: TODO
 
 Example configuration:
-```
+```yaml
 
 //TODO
 
@@ -202,7 +202,7 @@ Example configuration:
 - Repo: TODO
 
 Example configuration:
-```
+```yaml
 
 //TODO
 
@@ -211,7 +211,7 @@ Example configuration:
 - Repo: TODO
 
 Example configuration:
-```
+```yaml
 
 //TODO
 
@@ -256,7 +256,7 @@ Then select the theme under appearance in profile settings.
 - Repo: TODO
 
 Example configuration:
-```
+```yaml
 
 //TODO
 
@@ -265,7 +265,7 @@ Example configuration:
 - Repo: TODO
 
 Example configuration:
-```
+```yaml
 
 //TODO
 
@@ -274,7 +274,7 @@ Example configuration:
 - Repo: TODO
 
 Example configuration:
-```
+```yaml
 
 //TODO
 
@@ -283,7 +283,7 @@ Example configuration:
 - Repo: TODO
 
 Example configuration:
-```
+```yaml
 
 //TODO
 
@@ -292,7 +292,7 @@ Example configuration:
 - Repo: TODO
 
 Example configuration:
-```
+```yaml
 
 //TODO
 
@@ -301,7 +301,7 @@ Example configuration:
 - Repo: TODO
 
 Example configuration:
-```
+```yaml
 
 //TODO
 
@@ -310,7 +310,7 @@ Example configuration:
 - Repo: TODO
 
 Example configuration:
-```
+```yaml
 
 //TODO
 
@@ -319,7 +319,7 @@ Example configuration:
 - Repo: TODO
 
 Example configuration:
-```
+```yaml
 
 //TODO
 
@@ -348,7 +348,7 @@ config.source('theme.py')
 - Repo: TODO
 
 Example configuration:
-```
+```yaml
 
 //TODO
 
@@ -357,7 +357,7 @@ Example configuration:
 - Repo: TODO
 
 Example configuration:
-```
+```yaml
 
 //TODO
 
@@ -366,7 +366,7 @@ Example configuration:
 - Repo: TODO
 
 Example configuration:
-```
+```yaml
 
 //TODO
 
@@ -375,7 +375,7 @@ Example configuration:
 - Repo: TODO
 
 Example configuration:
-```
+```yaml
 
 //TODO
 
@@ -384,7 +384,7 @@ Example configuration:
 - Repo: TODO
 
 Example configuration:
-```
+```yaml
 
 //TODO
 
@@ -393,7 +393,7 @@ Example configuration:
 - Repo: TODO
 
 Example configuration:
-```
+```yaml
 
 //TODO
 
@@ -402,7 +402,7 @@ Example configuration:
 - Repo: TODO
 
 Example configuration:
-```
+```yaml
 
 //TODO
 
@@ -456,7 +456,7 @@ colors {
 - Repo: TODO
 
 Example configuration:
-```
+```yaml
 
 //TODO
 
@@ -465,7 +465,7 @@ Example configuration:
 - Repo: TODO
 
 Example configuration:
-```
+```yaml
 
 //TODO
 
@@ -474,7 +474,7 @@ Example configuration:
 - Repo: TODO
 
 Example configuration:
-```
+```yaml
 
 //TODO
 
@@ -483,7 +483,7 @@ Example configuration:
 - Repo: TODO
 
 Example configuration:
-```
+```yaml
 
 //TODO
 
@@ -492,7 +492,7 @@ Example configuration:
 - Repo: TODO
 
 Example configuration:
-```
+```yaml
 
 //TODO
 
@@ -501,7 +501,7 @@ Example configuration:
 - Repo: TODO
 
 Example configuration:
-```
+```yaml
 
 //TODO
 
@@ -510,7 +510,7 @@ Example configuration:
 - Repo: https://github.com/chriskempson/base16-vim
 
 Example configuration:
-```
+```yaml
 vim:
   enabled: true
   files:
@@ -525,7 +525,7 @@ Then add `colorscheme base16` to your vim config
 - Repo: TODO
 
 Example configuration:
-```
+```yaml
 
 //TODO
 
@@ -534,7 +534,7 @@ Example configuration:
 - Repo: TODO
 
 Example configuration:
-```
+```yaml
 
 //TODO
 
@@ -543,7 +543,7 @@ Example configuration:
 - Repo: TODO
 
 Example configuration:
-```
+```yaml
 
 //TODO
 
@@ -552,7 +552,7 @@ Example configuration:
 - Repo: TODO
 
 Example configuration:
-```
+```yaml
 
 //TODO
 
@@ -561,7 +561,7 @@ Example configuration:
 - Repo: TODO
 
 Example configuration:
-```
+```yaml
 
 //TODO
 
@@ -570,7 +570,7 @@ Example configuration:
 - Repo: TODO
 
 Example configuration:
-```
+```yaml
 
 //TODO
 
@@ -579,7 +579,7 @@ Example configuration:
 - Repo: TODO
 
 Example configuration:
-```
+```yaml
 
 //TODO
 
