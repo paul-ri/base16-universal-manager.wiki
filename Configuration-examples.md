@@ -622,13 +622,18 @@ Example configuration:
 
 ```
 #### xresources
-- Repo: TODO
+- Repo: https://github.com/pinpox/base16-xresources
 
 Example configuration:
 ```yaml
-
-//TODO
-
+xresources:
+  enabled: true
+  # Replace <username> with your username. '~/' doesn't work here
+  hook: xrdb -load /home/<username>/.Xresources
+  files:
+    default:
+      path: ~/.Xresources.d/colors
+      mode: rewrite
 ```
 #### xshell
 - Repo: TODO
