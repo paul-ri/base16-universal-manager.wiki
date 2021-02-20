@@ -168,14 +168,21 @@ Example configuration:
 
 ```
 #### i3
-- Repo: TODO
+- Repo: https://github.com/khamer/base16-i3
 
 Example configuration:
 ```yaml
-
-//TODO
-
+i3:
+  enabled: true
+  hook: i3-msg 'restart'
+  files:
+    default:
+      path: ~/.config/i3/config
+      mode: replace
+      start_marker: "# <<<<<<<<<<"
+      end_marker: "# >>>>>>>>>>"
 ```
+i3 cannot include files, the colors have to be set in the main configuration file.
 #### i3status-rust
 - Repo: TODO
 
