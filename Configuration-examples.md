@@ -108,6 +108,20 @@ Example configuration:
 //TODO
 
 ```
+#### foot
+- Repo: https://codeberg.org/dnkl/foot
+
+Example configuration:
+```yaml
+foot:
+  enabled: true
+  files:
+    default-256:
+      path: ~/.config/foot/foot.ini
+      mode: replace
+      start_marker: "# <<<<<<<<<<"
+      end_marker: "# >>>>>>>>>>"
+```
 #### fzf
 - Repo: https://github.com/fnune/base16-fzf
 
