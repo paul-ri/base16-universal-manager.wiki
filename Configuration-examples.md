@@ -621,6 +621,19 @@ Example configuration:
 //TODO
 
 ```
+#### wofi
+- Repo: https://git.sr.ht/~knezi/base16-wofi
+
+Example configuration:
+```yaml
+wofi:
+  enabled: true
+  files:
+    default:
+      path: ~/.config/wofi/style.css
+      mode: rewrite
+```
+The configuration folder must exist first: `mkdir -p ~/.config/wofi`
 #### xcode
 - Repo: TODO
 
