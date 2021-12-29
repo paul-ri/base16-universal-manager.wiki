@@ -409,8 +409,9 @@ rofi:
 In the `~/.config/rofi/config.rasi` file, add:
 ```
 configuration {
-  theme: "~/.config/rofi/base16-theme.rasi";
+  # Your config
 }
+@theme "~/.config/rofi/base16-theme.rasi"
 ```
 #### shell
 - Repo: https://github.com/chriskempson/base16-shell
